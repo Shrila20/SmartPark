@@ -1,0 +1,2 @@
+# Python packages for SmartPark (the real list is in backend/requirements.txt)
+-r backend/requirements.txt
