@@ -165,22 +165,22 @@ npm run build    # writes into backend/web
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](screenshots/Dashboard.jpeg)
 
 ### Live Parking
-![Live Parking](screenshots/Live_Parking.png)
+![Live Parking](screenshots/Live_Parking.jpeg)
 
 ### Find Parking
-![Find Parking](screenshots/Find_Parking.png)
+![Find Parking](screenshots/Find_Parking.jpeg)
 
 ### Parking History
-![Parking History](screenshots/Parking_History.png)
+![Parking History](screenshots/Parking_History.jpeg)
 
 ### Fee Calculator
-![Fee Calculator](screenshots/Fee_Calculator.png)
+![Fee Calculator](screenshots/Fee_Calculator.jpeg)
 
 ### Pay Parking
-![Pay Parking](screenshots/Pay_Parking.png)
+![Pay Parking](screenshots/Pay_Parking.jpeg)\
 
 ## Limits
 
