@@ -162,6 +162,25 @@ npm install
 npm run dev      # live reload at http://localhost:5173 (start the backend on port 5000 first)
 npm run build    # writes into backend/web
 ```
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Live Parking
+![Live Parking](screenshots/Live_Parking.png)
+
+### Find Parking
+![Find Parking](screenshots/Find_Parking.png)
+
+### Parking History
+![Parking History](screenshots/Parking_History.png)
+
+### Fee Calculator
+![Fee Calculator](screenshots/Fee_Calculator.png)
+
+### Pay Parking
+![Pay Parking](screenshots/Pay_Parking.png)
 
 ## Limits
 
