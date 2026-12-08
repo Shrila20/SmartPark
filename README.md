@@ -177,7 +177,7 @@ npm run build    # writes into backend/web
 ![Parking History](screenshots/Parking_History.jpeg)
 
 ### Fee Calculator
-![Fee Calculator](screenshots/Fee_Calculator.jpeg)
+![Fee Calculator](screenshots/Fee%20Calculator.jpeg)
 
 ### Pay Parking
 ![Pay Parking](screenshots/Pay_Parking.jpeg)\
