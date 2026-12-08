@@ -180,7 +180,7 @@ npm run build    # writes into backend/web
 ![Fee Calculator](screenshots/Fee%20Calculator.jpeg)
 
 ### Pay Parking
-![Pay Parking](screenshots/Pay_Parking.jpeg)\
+![Pay Parking](screenshots/Pay_Parking.jpeg)
 
 ## Limits
 
